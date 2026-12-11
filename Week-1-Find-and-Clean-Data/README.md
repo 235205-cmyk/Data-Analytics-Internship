@@ -11,7 +11,7 @@ Several columns have blank cells, date_added is stored as text, and duration mix
 minutes and seasons, so cleaning is needed.
 
 ## Google Sheet
-(add your sheet link here)
+(https://docs.google.com/spreadsheets/d/1IM0e_hVqTlmtTgdHuTJy6gqT31qI1HlxyX-sYmOjDLQ/edit?usp=sharing)
 
 ## Questions I want the data to answer
 1. How has the number of titles added per year changed over time?
