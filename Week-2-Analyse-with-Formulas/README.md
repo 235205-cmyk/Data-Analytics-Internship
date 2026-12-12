@@ -1,11 +1,13 @@
 # Week 2: Analyse with Formulas
 
+**Intern:** Maiza Fatima
+
 ## Dataset
 Cleaned Netflix Movies and TV Shows data from Week 1 (8,807 rows).
 Source: https://www.kaggle.com/datasets/shivamb/netflix-shows
 
 ## Google Sheet
-https://docs.google.com/spreadsheets/d/1IM0e_hVqTlmtTgdHuTJy6gqT31ql1HlxyX-sYmOjDLQ/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1IM0e_hVqTlmtTgdHuTJy6gqT31qI1HlxyX-sYmOjDLQ/edit?usp=sharing
 
 Tabs: `Original`, `Cleaned`, `Analysis` (formulas), `Pivot_Year` and `Pivot_Type` (pivot tables).
 
